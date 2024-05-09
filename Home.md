@@ -4,7 +4,7 @@
 SteamLens utilizes a dataset comprising Steam game data for processing and visualization, encompassing information such as game name, release date, price, supported operating systems (Windows, Mac, Linux), user scores, positive and negative votes, developers, publishers, categories, genres, and tags.
 
 ## SteamLens Proposal
-* [[Project Proposal]]
+* [Project Proposal](https://docs.google.com/document/d/1GnFoABUNMin5Rpu-b2_vQP5a0CFT8EuwDSRImBIfSxE/edit?usp=sharing)
 
 ## Development Plan
 * [[Weekly Plan]]
