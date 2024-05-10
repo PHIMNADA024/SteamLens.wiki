@@ -11,7 +11,8 @@ SteamLens utilizes a dataset comprising Steam game data for processing and visua
 
 ## Design Documents and UML Diagram
 * [[Design Documents]]
-* [[UML Diagram]]
+* [[UML Class Diagram]]
+* [[UML Sequence Diagram]]
 
 ## How to Install
 * [[Installation]]
