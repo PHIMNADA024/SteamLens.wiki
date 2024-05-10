@@ -16,3 +16,6 @@ SteamLens utilizes a dataset comprising Steam game data for processing and visua
 
 ## How to Install
 * [[Installation]]
+
+## Source
+* [SteamLens Dataset](https://www.kaggle.com/datasets/fronkongames/steam-games-dataset)
